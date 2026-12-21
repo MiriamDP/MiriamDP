@@ -86,9 +86,10 @@ Dashboard interactivo para analizar y comparar la actividad sísmica de diferent
 - Visualización interactiva y análisis temporal.
 - Desarrollo de un cuadro de mando para facilitar la interpretación de datos.
 
-**Tecnologías:** Python · SQL · PostgreSQL · Plotly.
+**Tecnologías:** Python · SQL · PostgreSQL · Plotly · Kafka · FastAPI.
 
-[Ver repositorio](https://github.com/MiriamDP/sismic-observer)
+[Ver repositorio backend](https://github.com/MiriamDP/sismic-observer)
+[Ver repositorio frontend](https://github.com/MiriamDP/sismic-panel)
 
 ### 🚴 Databricks
 Práctica realizada durante el Bootcamp de Databricks de Data With Baraa [Ver repositorio del Bootcamp](https://github.com/DataWithBaraa/databricks_bootcamp_2026)
